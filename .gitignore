@@ -36,3 +36,4 @@ output.json
 obj/
 .externalNativeBuild
 .~lock*
+*.mp4
