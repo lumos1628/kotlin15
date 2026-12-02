@@ -34,4 +34,5 @@ output.json
      
 #NDK
 obj/
-.externalNativeBuild.~lock*
+.externalNativeBuild
+.~lock*
